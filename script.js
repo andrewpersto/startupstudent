@@ -266,6 +266,23 @@
     });
   }
 
+  /* Copy-link buttons (end of chapter one). */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('button[data-copy]') : null;
+    if (!b) return;
+    var url = b.getAttribute('data-copy');
+    var done = function () {
+      b.textContent = 'Link copied';
+      track('share', { method: 'copy_link', item_id: 'chapter-one' });
+      window.setTimeout(function () { b.textContent = 'Copy link'; }, 2500);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy this link', url); });
+    } else {
+      window.prompt('Copy this link', url);
+    }
+  });
+
   /* ---------- Click tracking: CTAs and the PDF ---------- */
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest('a[data-cta], a[data-pdf]') : null;

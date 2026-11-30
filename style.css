@@ -548,3 +548,10 @@ p.kicker, .prose p.kicker, .opening .meta p.kicker, .inside-head p.kicker, .on-i
 .shows li::before { content: ""; position: absolute; left: 0; top: 1.15em; width: 14px; height: 2px; background: var(--orange); }
 .press-desc ul { margin: 0 0 16px; padding-left: 22px; }
 .press-desc li { margin: 4px 0; }
+
+/* Chapter one ending: print ask, pass-it-on line, copy link */
+.final .print-ask { margin: 26px 0 0; color: var(--on-ink-mute); }
+.final .print-ask + .signup { margin-top: 12px; }
+.final .pass-on { margin: 30px 0 0; padding-top: 22px; border-top: 1px solid var(--line-ink); color: var(--cream); }
+.copy-link { font: inherit; font-weight: 600; color: var(--orange); background: none; border: 0; padding: 0; margin-left: 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.copy-link:hover { color: var(--cream); }
