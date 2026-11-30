@@ -8,7 +8,7 @@
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbx9RlRL4sLZrTAoRuuaAoxf5gRypanyWEJR69WZG55gNbZynzUC2U4AdFn5pOiJ8-tVqw/exec';
   var SITE = 'https://www.thestudentfounder.com';
   // Set this to the retail pre-order link when it exists. Empty means no pre-order button.
-  var PREORDER_URL = '';
+  var PREORDER_URL = 'https://www.amazon.com/dp/B0GY13P6QQ';
 
   /* Google Analytics events. No-op when gtag is absent or blocked. */
   function track(name, params) {
@@ -245,7 +245,7 @@
     form.classList.add('is-done', 'is-returning');
     var done = form.querySelector('.done');
     if (done) {
-      done.innerHTML = '<strong>You’re on the list.</strong><p>The book is out February 23, 2027. I’ll write when preorders open and on the day it’s out.</p>' +
+      done.innerHTML = '<strong>You’re on the list.</strong><p>The book is out February 23, 2027. Kindle preorders are open. I’ll write when the paperback and hardcover are, and on the day it’s out.</p>' +
         '<div class="done-actions"><a class="btn" href="prologue.html" data-cta="done-read">Read chapter one <span class="arr" aria-hidden="true">&rarr;</span></a>' +
         '<a class="btn ghost" href="the-student-founder-chapter-one.pdf" download data-pdf>Download the PDF</a></div>';
     }

@@ -541,3 +541,10 @@ p.kicker, .prose p.kicker, .opening .meta p.kicker, .inside-head p.kicker, .on-i
   .book-facts li { grid-template-columns: 64px minmax(0, 1fr); }
   .book-facts b { font-size: 48px; }
 }
+
+/* Back-cover bullets in the book section, and lists in the press description */
+.shows { list-style: none; margin: 0 0 26px; padding: 0; }
+.shows li { position: relative; padding: 9px 0 9px 28px; font-size: 19px; line-height: 1.45; font-weight: 600; color: var(--cream); border-bottom: 1px solid var(--line-ink); }
+.shows li::before { content: ""; position: absolute; left: 0; top: 1.15em; width: 14px; height: 2px; background: var(--orange); }
+.press-desc ul { margin: 0 0 16px; padding-left: 22px; }
+.press-desc li { margin: 4px 0; }
