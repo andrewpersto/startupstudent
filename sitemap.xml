@@ -79,4 +79,9 @@
     <loc>https://www.thestudentfounder.com/newsletter/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
+  <url>
+    <loc>https://www.thestudentfounder.com/what-is-a-student-founder.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
