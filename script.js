@@ -262,7 +262,7 @@
       a.href = PREORDER_URL; a.target = '_blank'; a.rel = 'noopener';
       a.removeAttribute('data-focus');
       a.setAttribute('data-cta', a.classList.contains('top-link') ? 'preorder-header' : 'preorder-sticky');
-      a.innerHTML = 'Preorder on Kindle <span aria-hidden="true">&rarr;</span>';
+      a.innerHTML = a.classList.contains('top-link') ? 'Preorder<span class="tl-long"> on Kindle</span> <span aria-hidden="true">&rarr;</span>' : 'Preorder on Kindle <span aria-hidden="true">&rarr;</span>';
     });
   }
 
