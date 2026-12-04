@@ -580,3 +580,11 @@ p.kicker, .prose p.kicker, .opening .meta p.kicker, .inside-head p.kicker, .on-i
 .newsletter-body { padding-bottom: clamp(56px, 8vw, 96px); }
 .newsletter-body h2 { margin-top: 1.6em; }
 .issues-empty { color: var(--text-mute); }
+
+/* Header: Chapter one and Guides links on wider screens only */
+@media (max-width: 860px) { .tn-wide { display: none; } }
+@media (min-width: 861px) { .top .wrap { gap: 22px; } }
+
+/* Chapter list: link from a chapter to its guide */
+.contents .guide-link { display: inline-block; margin-top: 12px; font-size: 14px; font-weight: 600; color: var(--orange); text-decoration: none; }
+.contents .guide-link:hover { text-decoration: underline; }
