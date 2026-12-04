@@ -7,6 +7,12 @@
 
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbx9RlRL4sLZrTAoRuuaAoxf5gRypanyWEJR69WZG55gNbZynzUC2U4AdFn5pOiJ8-tVqw/exec';
   var SITE = 'https://www.thestudentfounder.com';
+  /* Dated notes: anything with data-until is removed once that time has passed. */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-until]'), function (el) {
+    var t = Date.parse(el.getAttribute('data-until'));
+    if (!isNaN(t) && Date.now() > t) el.parentNode.removeChild(el);
+  });
+
   // Set this to the retail pre-order link when it exists. Empty means no pre-order button.
   var PREORDER_URL = 'https://www.amazon.com/dp/B0GY13P6QQ';
 
