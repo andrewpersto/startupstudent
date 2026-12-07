@@ -588,3 +588,6 @@ p.kicker, .prose p.kicker, .opening .meta p.kicker, .inside-head p.kicker, .on-i
 /* Chapter list: link from a chapter to its guide */
 .contents .guide-link { display: inline-block; margin-top: 12px; font-size: 14px; font-weight: 600; color: var(--orange); text-decoration: none; }
 .contents .guide-link:hover { text-decoration: underline; }
+
+.shows li { font-weight: 400; }
+.shows li strong { font-weight: 700; }
