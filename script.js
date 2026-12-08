@@ -364,6 +364,44 @@
     }
   }
 
+  /* ---------- Newsletter signup (beehiiv embed) ----------
+     The embed runs in an iframe and only shows a check mark. It also posts a
+     message to this page when a signup goes through, so we say thanks here. */
+  var bhFrame = document.querySelector('iframe.beehiiv');
+  if (bhFrame) {
+    var bhDone = false;
+    window.addEventListener('message', function (ev) {
+      if (bhDone || ev.origin !== 'https://embeds.beehiiv.com') return;
+      if (!ev.data || ev.data.type !== 'BEEHIIV_SUBSCRIBER_FORM_SUBMITTED') return;
+      bhDone = true;
+      track('sign_up', { method: 'newsletter', form_source: 'newsletter-page' });
+
+      var note = document.createElement('p');
+      note.className = 'nl-done';
+      note.setAttribute('role', 'status');
+      note.innerHTML = '<strong>You\u2019re subscribed.</strong> Thanks for signing up.';
+      bhFrame.parentNode.insertBefore(note, bhFrame);
+      bhFrame.hidden = true;
+
+      if (typeof HTMLDialogElement !== 'function') return;
+      var dlg = document.createElement('dialog');
+      dlg.className = 'nl-thanks';
+      dlg.setAttribute('aria-labelledby', 'nl-thanks-h');
+      dlg.innerHTML =
+        '<p class="kicker">The Student Founder newsletter</p>' +
+        '<h2 class="h2" id="nl-thanks-h">You\u2019re <span>subscribed</span></h2>' +
+        '<p>Thanks for signing up. You\u2019ll get one email each Saturday morning.</p>' +
+        '<div class="nl-thanks-row">' +
+        '<a class="btn" href="/#email-hero" data-cta="newsletter-thanks-chapter">Read chapter one free <span class="arr">\u2192</span></a>' +
+        '<button type="button" class="nl-close">Close</button>' +
+        '</div>';
+      document.body.appendChild(dlg);
+      dlg.querySelector('.nl-close').addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+      try { dlg.showModal(); } catch (e) {}
+    });
+  }
+
   /* ---------- Reading progress (prologue) ---------- */
   var progress = document.querySelector('.progress');
   if (progress) {

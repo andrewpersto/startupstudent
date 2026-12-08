@@ -577,6 +577,15 @@ p.kicker, .prose p.kicker, .opening .meta p.kicker, .inside-head p.kicker, .on-i
 /* Newsletter page */
 .newsletter-page .final .h2 { max-width: 16ch; }
 .newsletter-page .beehiiv { display: block; margin-top: 28px; max-width: 520px; }
+.newsletter-page .nl-done { margin: 28px 0 0; max-width: 520px; padding: 16px 20px; border: 2px solid var(--orange); border-radius: var(--radius); color: var(--cream); font-size: 18px; }
+.nl-thanks { width: min(480px, calc(100vw - 32px)); padding: 36px 32px 30px; border: 0; border-top: 6px solid var(--orange); border-radius: var(--radius); background: var(--ink); color: var(--cream); }
+.nl-thanks::backdrop { background: rgba(20, 18, 16, 0.72); }
+.nl-thanks .kicker { margin: 0 0 10px; }
+.nl-thanks .h2 { margin: 0 0 14px; color: var(--cream); }
+.nl-thanks .h2 span { color: var(--orange); }
+.nl-thanks p { margin: 0; color: var(--on-ink-soft); font-size: 18px; line-height: 1.5; }
+.nl-thanks-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 26px; }
+.nl-thanks .nl-close { font: 600 17px/1 var(--sans); color: var(--cream); background: none; border: 0; padding: 10px 2px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .newsletter-body { padding-bottom: clamp(56px, 8vw, 96px); }
 .newsletter-body h2 { margin-top: 1.6em; }
 .issues-empty { color: var(--text-mute); }
