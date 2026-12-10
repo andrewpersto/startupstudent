@@ -638,3 +638,13 @@ p.kicker, .prose p.kicker, .opening .meta p.kicker, .inside-head p.kicker, .on-i
 .share-end .share-label { flex-basis: 100%; margin-bottom: 4px; }
 @media (max-width: 420px) { .share-btn { padding: 8px 12px; } }
 @media print { .share { display: none !important; } }
+
+/* Footer: social icons */
+.footer .social { display: flex; gap: 10px; flex-basis: 100%; order: -1; margin-bottom: 6px; }
+.footer .social a {
+  display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px;
+  border: 1px solid var(--line-ink); border-radius: 50%; color: var(--on-ink-soft);
+  transition: color .15s ease, border-color .15s ease, background .15s ease;
+}
+.footer .social a:hover, .footer .social a:focus-visible { color: #fff; background: var(--orange); border-color: var(--orange); }
+.footer .social svg { width: 18px; height: 18px; }
