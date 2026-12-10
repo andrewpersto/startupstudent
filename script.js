@@ -374,7 +374,7 @@
       if (bhDone || ev.origin !== 'https://embeds.beehiiv.com') return;
       if (!ev.data || ev.data.type !== 'BEEHIIV_SUBSCRIBER_FORM_SUBMITTED') return;
       bhDone = true;
-      track('sign_up', { method: 'newsletter', form_source: 'newsletter-page' });
+      track('sign_up', { method: 'newsletter', form_source: bhFrame.getAttribute('data-source') || 'newsletter-page' });
 
       var note = document.createElement('p');
       note.className = 'nl-done';

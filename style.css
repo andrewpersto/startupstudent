@@ -600,3 +600,23 @@ p.kicker, .prose p.kicker, .opening .meta p.kicker, .inside-head p.kicker, .on-i
 
 .shows li { font-weight: 400; }
 .shows li strong { font-weight: 700; }
+
+/* Newsletter issue pages and the past-issues list */
+.issue-page .kicker a { color: inherit; text-decoration: none; }
+.issue-page .kicker a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.issue-page .reading h1 { font-size: clamp(52px, 7.4vw, 96px); max-width: 12ch; }
+.issue-page .chapter h2:first-child { margin-top: 8px; }
+.issues { list-style: none; padding: 0; margin: 0 0 1.4em; display: grid; gap: 10px; }
+.issues a { display: block; padding: 14px 18px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; color: inherit; }
+.issues a:hover { border-color: var(--orange); }
+.issues b { display: block; color: var(--ink); }
+.issues span { display: block; font-size: 15px; color: var(--text-soft); margin-top: 2px; }
+.on-ink .fine.issue-link a { color: var(--cream); font-weight: 600; }
+
+/* Header: the newsletter link stands out as an outlined pill */
+.top-nav[data-cta="newsletter-nav"] {
+  color: var(--cream); border: 1.5px solid var(--orange); border-radius: 999px; padding: 8px 15px;
+  transition: background .15s ease, color .15s ease;
+}
+.top-nav[data-cta="newsletter-nav"]:hover, .top-nav[data-cta="newsletter-nav"][aria-current="page"] { background: var(--orange); color: #fff; }
+@media (max-width: 420px) { .top-nav[data-cta="newsletter-nav"] { padding: 6px 10px; } }
