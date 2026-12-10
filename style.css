@@ -620,3 +620,21 @@ p.kicker, .prose p.kicker, .opening .meta p.kicker, .inside-head p.kicker, .on-i
 }
 .top-nav[data-cta="newsletter-nav"]:hover, .top-nav[data-cta="newsletter-nav"][aria-current="page"] { background: var(--orange); color: #fff; }
 @media (max-width: 420px) { .top-nav[data-cta="newsletter-nav"] { padding: 6px 10px; } }
+
+/* Share row on newsletter issues */
+.share { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: 680px; }
+.share-label { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--text-mute); margin-right: 6px; }
+.share-btn {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 8px 14px;
+  font: 600 14px/1 var(--sans); color: var(--ink); background: none; text-decoration: none; cursor: pointer;
+  border: 1px solid rgba(20,18,16,.22); border-radius: 999px; transition: border-color .15s ease, color .15s ease, background .15s ease;
+}
+.share-btn svg { width: 17px; height: 17px; flex: none; }
+.share-btn:hover, .share-btn:focus-visible { border-color: var(--orange); color: var(--orange); }
+.share-btn[hidden] { display: none; }
+.issue-page .guide .byline { margin-bottom: 18px; }
+.share-top { margin-bottom: 40px; }
+.share-end { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
+.share-end .share-label { flex-basis: 100%; margin-bottom: 4px; }
+@media (max-width: 420px) { .share-btn { padding: 8px 12px; } }
+@media print { .share { display: none !important; } }

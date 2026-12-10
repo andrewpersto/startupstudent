@@ -272,21 +272,40 @@
     });
   }
 
-  /* Copy-link buttons (end of chapter one). */
+  /* Copy-link buttons (end of chapter one, newsletter issues). */
   document.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('button[data-copy]') : null;
     if (!b) return;
     var url = b.getAttribute('data-copy');
+    var label = b.querySelector('[data-label]') || b;
     var done = function () {
-      b.textContent = 'Link copied';
-      track('share', { method: 'copy_link', item_id: 'chapter-one' });
-      window.setTimeout(function () { b.textContent = 'Copy link'; }, 2500);
+      label.textContent = 'Link copied';
+      track('share', { method: 'copy_link', item_id: b.getAttribute('data-item') || 'chapter-one' });
+      window.setTimeout(function () { label.textContent = 'Copy link'; }, 2500);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy this link', url); });
     } else {
       window.prompt('Copy this link', url);
     }
+  });
+
+  /* Share rows: the phone's own share sheet where there is one, and tracking. */
+  Array.prototype.forEach.call(document.querySelectorAll('.share-native'), function (b) {
+    if (typeof navigator.share === 'function') b.hidden = false;
+  });
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-share]') : null;
+    if (!el) return;
+    var row = el.closest('.share');
+    var item = row ? row.getAttribute('data-share-item') : '';
+    var method = el.getAttribute('data-share');
+    if (method === 'native' && row) {
+      navigator.share({ title: row.getAttribute('data-share-title'), url: row.getAttribute('data-share-url') })
+        .then(function () { track('share', { method: 'native', item_id: item }); }, function () {});
+      return;
+    }
+    track('share', { method: method, item_id: item });
   });
 
   /* ---------- Click tracking: CTAs and the PDF ---------- */
