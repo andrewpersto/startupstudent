@@ -13,8 +13,9 @@
     if (!isNaN(t) && Date.now() > t) el.parentNode.removeChild(el);
   });
 
-  // Set this to the retail pre-order link when it exists. Empty means no pre-order button.
-  var PREORDER_URL = 'https://www.amazon.com/dp/B0GY13P6QQ';
+  // Where the header and sticky Preorder buttons go: the list of formats and stores on this page,
+  // or the one on the home page. Empty means no preorder button.
+  var PREORDER_URL = document.getElementById('preorder') ? '#preorder' : '/#preorder';
 
   /* Google Analytics events. No-op when gtag is absent or blocked. */
   function track(name, params) {
@@ -251,24 +252,23 @@
     form.classList.add('is-done', 'is-returning');
     var done = form.querySelector('.done');
     if (done) {
-      done.innerHTML = '<strong>You’re on the list.</strong><p>The book is out February 23, 2027. Kindle preorders are open. I’ll write when the paperback and hardcover are, and on the day it’s out.</p>' +
+      done.innerHTML = '<strong>You’re on the list.</strong><p>The book is out February 23, 2027. You can <a href="/#preorder" data-cta="done-preorder">preorder it now</a> in paperback, hardcover or Kindle. I’ll write on the day it’s out.</p>' +
         '<div class="done-actions"><a class="btn" href="prologue.html" data-cta="done-read">Read chapter one <span class="arr" aria-hidden="true">&rarr;</span></a>' +
         '<a class="btn ghost" href="the-student-founder-chapter-one.pdf" download data-pdf>Download the PDF</a></div>';
     }
   }
   if (alreadySignedUp) Array.prototype.forEach.call(forms, markListed);
 
-  /* Preorder: set PREORDER_URL at the top of this file to the Amazon link and every
-     preorder button on the site turns on. Until then the chapter-one form is the ask. */
+  /* Preorder: the header and sticky buttons jump to the list of formats and stores.
+     The store links themselves are in the HTML (ul.formats). */
   if (PREORDER_URL) {
     Array.prototype.forEach.call(document.querySelectorAll('[data-when="live"]'), function (el) { el.hidden = false; });
     Array.prototype.forEach.call(document.querySelectorAll('[data-when="pre"]'), function (el) { el.hidden = true; });
-    Array.prototype.forEach.call(document.querySelectorAll('a[data-preorder-link]'), function (a) { a.href = PREORDER_URL; });
     Array.prototype.forEach.call(document.querySelectorAll('.top-link, .sticky-cta'), function (a) {
-      a.href = PREORDER_URL; a.target = '_blank'; a.rel = 'noopener';
+      a.href = PREORDER_URL; a.removeAttribute('target');
       a.removeAttribute('data-focus');
       a.setAttribute('data-cta', a.classList.contains('top-link') ? 'preorder-header' : 'preorder-sticky');
-      a.innerHTML = a.classList.contains('top-link') ? 'Preorder<span class="tl-long"> on Kindle</span> <span aria-hidden="true">&rarr;</span>' : 'Preorder on Kindle <span aria-hidden="true">&rarr;</span>';
+      a.innerHTML = 'Preorder <span aria-hidden="true">&rarr;</span>';
     });
   }
 

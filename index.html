@@ -94,14 +94,50 @@
 "bookFormat": "https://schema.org/Paperback",
 "isbn": "9798982943309",
 "datePublished": "2027-02-23",
-"inLanguage": "en-US"
+"inLanguage": "en-US",
+"offers": [
+{
+"@type": "Offer",
+"price": "19.95",
+"priceCurrency": "USD",
+"availability": "https://schema.org/PreOrder",
+"url": "https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943309",
+"seller": {"@type": "Organization", "name": "Barnes & Noble"}
+},
+{
+"@type": "Offer",
+"price": "19.95",
+"priceCurrency": "USD",
+"availability": "https://schema.org/PreOrder",
+"url": "https://bookshop.org/book/9798982943309",
+"seller": {"@type": "Organization", "name": "Bookshop.org"}
+}
+]
 },
 {
 "@type": "Book",
 "bookFormat": "https://schema.org/Hardcover",
 "isbn": "9798982943316",
 "datePublished": "2027-02-23",
-"inLanguage": "en-US"
+"inLanguage": "en-US",
+"offers": [
+{
+"@type": "Offer",
+"price": "28.95",
+"priceCurrency": "USD",
+"availability": "https://schema.org/PreOrder",
+"url": "https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943316",
+"seller": {"@type": "Organization", "name": "Barnes & Noble"}
+},
+{
+"@type": "Offer",
+"price": "28.95",
+"priceCurrency": "USD",
+"availability": "https://schema.org/PreOrder",
+"url": "https://bookshop.org/book/9798982943316",
+"seller": {"@type": "Organization", "name": "Bookshop.org"}
+}
+]
 }
 ],
 "publisher": {
@@ -136,7 +172,7 @@
 "name": "When does The Student Founder come out, and how do I preorder?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "Tuesday, February 23, 2027, from Student Founder Press. The Kindle edition is $9.99 and can be preordered on Amazon now at https://www.amazon.com/dp/B0GY13P6QQ. The paperback ($19.95) and hardcover ($28.95) open for preorder once the printer's proofs are approved. Leave your email at thestudentfounder.com to get chapter one now and a note when they do."
+"text": "Tuesday, February 23, 2027, from Student Founder Press. You can preorder all three editions now. The paperback ($19.95) and hardcover ($28.95) are at Barnes & Noble and Bookshop.org, and the Kindle edition ($9.99) is on Amazon at https://www.amazon.com/dp/B0GY13P6QQ. Chapter one is free to read at thestudentfounder.com."
 }
 },
 {
@@ -289,13 +325,17 @@
 <h1 id="title"><span class="visually-hidden">The Student Founder: </span>Learn like a student. <span class="l2">Build like a founder.</span></h1>
 <figure class="hero-cover">
 <img src="cover-560.jpg" srcset="cover-360.jpg 360w, cover-560.jpg 560w, cover-840.jpg 840w" sizes="(max-width: 900px) 96px, 380px" alt="The Student Founder by Andrew Ashur, front cover. How to start your first real business with no money and no experience. Learn like a student. Build like a founder." width="560" height="840" fetchpriority="high" decoding="async">
-<figcaption>Kindle $9.99 &middot; Paperback and hardcover to follow</figcaption>
+<figcaption>Paperback $19.95 &middot; Hardcover $28.95 &middot; Kindle $9.99</figcaption>
 </figure>
 <p class="lede"><strong>How to start your first real business with no money and no experience.</strong> I had forty-two dollars in the company account, no engineering degree, and a half-built drone in a garage. This book is how I started anyway, and how you can start your first business without quitting your job or betting your savings.</p>
 <div class="offer">
-<div class="preorder-row" data-when="live" hidden>
-<a class="btn" data-preorder-link href="#" target="_blank" rel="noopener" data-cta="preorder-hero">Preorder on Kindle &middot; $9.99 <span class="arr" aria-hidden="true">&rarr;</span></a>
-<p class="fine">Delivered to your Kindle on February 23, 2027. For the paperback or hardcover, leave your email below.</p>
+<div class="preorder-row">
+<p class="promise">Preorder the book.</p>
+<ul class="formats" id="preorder" aria-label="Preorder The Student Founder">
+<li><span class="fmt">Paperback <b>$19.95</b></span><span class="stores"><a href="https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943309" target="_blank" rel="noopener" data-cta="preorder-hero-paperback-bn" aria-label="Preorder the paperback at Barnes &amp; Noble">Barnes &amp; Noble</a><a href="https://bookshop.org/book/9798982943309" target="_blank" rel="noopener" data-cta="preorder-hero-paperback-bookshop" aria-label="Preorder the paperback at Bookshop.org">Bookshop.org</a></span></li>
+<li><span class="fmt">Hardcover <b>$28.95</b></span><span class="stores"><a href="https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943316" target="_blank" rel="noopener" data-cta="preorder-hero-hardcover-bn" aria-label="Preorder the hardcover at Barnes &amp; Noble">Barnes &amp; Noble</a><a href="https://bookshop.org/book/9798982943316" target="_blank" rel="noopener" data-cta="preorder-hero-hardcover-bookshop" aria-label="Preorder the hardcover at Bookshop.org">Bookshop.org</a></span></li>
+<li><span class="fmt">Kindle <b>$9.99</b></span><span class="stores"><a href="https://www.amazon.com/dp/B0GY13P6QQ" target="_blank" rel="noopener" data-cta="preorder-hero-kindle-amazon" aria-label="Preorder the kindle at Amazon">Amazon</a></span></li>
+</ul>
 </div>
 <form class="signup" data-source="hero" novalidate>
 <p class="promise">Read the first chapter free. <span>About 13 minutes.</span></p>
@@ -305,7 +345,7 @@
 <button type="submit">Send me chapter one</button>
 </div>
 <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-<p class="fine">You get the chapter now, as a PDF and a link. Kindle preorders are open. I&rsquo;ll write again when the paperback and hardcover are. Or <a href="prologue.html" data-cta="hero-read">start reading on the site</a>.</p>
+<p class="fine">You get the chapter now, as a PDF and a link. I&rsquo;ll write again on February 23, when the book is out. Or <a href="prologue.html" data-cta="hero-read">start reading on the site</a>.</p>
 <p class="fine">Every Saturday morning, a conversation with someone a few steps ahead of you. <span data-until="2026-12-12T14:00:00Z">The first issue goes out Saturday, December 12. </span><a href="newsletter/" data-cta="hero-newsletter">Join the newsletter</a>.</p>
 <p class="status" role="status" aria-live="polite"></p>
 <div class="done">
@@ -374,7 +414,11 @@
 <p>You either win or you learn. And what you learn compounds.</p>
 <p>You don&rsquo;t need to be enrolled anywhere to be a student founder. A student never stops learning. A founder sees a problem and decides it&rsquo;s theirs to solve. Do both, and you&rsquo;ll create value wherever you go, whether or not you ever start a company.</p>
 <div class="book-actions">
-<a class="btn" data-when="live" hidden data-preorder-link href="#" target="_blank" rel="noopener" data-cta="preorder-book">Preorder on Kindle &middot; $9.99 <span class="arr" aria-hidden="true">&rarr;</span></a>
+<ul class="formats" aria-label="Preorder The Student Founder">
+<li><span class="fmt">Paperback <b>$19.95</b></span><span class="stores"><a href="https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943309" target="_blank" rel="noopener" data-cta="preorder-book-paperback-bn" aria-label="Preorder the paperback at Barnes &amp; Noble">Barnes &amp; Noble</a><a href="https://bookshop.org/book/9798982943309" target="_blank" rel="noopener" data-cta="preorder-book-paperback-bookshop" aria-label="Preorder the paperback at Bookshop.org">Bookshop.org</a></span></li>
+<li><span class="fmt">Hardcover <b>$28.95</b></span><span class="stores"><a href="https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943316" target="_blank" rel="noopener" data-cta="preorder-book-hardcover-bn" aria-label="Preorder the hardcover at Barnes &amp; Noble">Barnes &amp; Noble</a><a href="https://bookshop.org/book/9798982943316" target="_blank" rel="noopener" data-cta="preorder-book-hardcover-bookshop" aria-label="Preorder the hardcover at Bookshop.org">Bookshop.org</a></span></li>
+<li><span class="fmt">Kindle <b>$9.99</b></span><span class="stores"><a href="https://www.amazon.com/dp/B0GY13P6QQ" target="_blank" rel="noopener" data-cta="preorder-book-kindle-amazon" aria-label="Preorder the kindle at Amazon">Amazon</a></span></li>
+</ul>
 <a class="btn" data-when="pre" href="#email-hero" data-focus data-cta="book-chapter">Read chapter one free <span class="arr" aria-hidden="true">&rarr;</span></a>
 </div>
 </div>
@@ -452,7 +496,7 @@
 <button type="submit">Send me chapter one</button>
 </div>
 <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-<p class="fine">Chapter one now, a note when the paperback and hardcover can be ordered, and one on February 23 when the book is out.</p>
+<p class="fine">Chapter one now, and a note on February 23 when the book is out.</p>
 <p class="status" role="status" aria-live="polite"></p>
 <div class="done">
 <strong>Done. Your number is in the email, and so is chapter one.</strong>
@@ -616,7 +660,7 @@
 </details>
 <details>
 <summary>When does it come out, and how do I preorder?</summary>
-<p>Tuesday, February 23, 2027. The Kindle edition is $9.99 and you can <a data-preorder-link href="https://www.amazon.com/dp/B0GY13P6QQ" target="_blank" rel="noopener" data-cta="preorder-faq">preorder it on Amazon</a> now. The paperback ($19.95) and hardcover ($28.95) open for preorder once the printer&rsquo;s proofs are approved. Leave your email and I&rsquo;ll write when they do.</p>
+<p>Tuesday, February 23, 2027. You can preorder all three editions now. The paperback ($19.95) is at <a href="https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943309" target="_blank" rel="noopener" data-cta="preorder-faq-paperback-bn" aria-label="Preorder the paperback at Barnes &amp; Noble">Barnes &amp; Noble</a> and <a href="https://bookshop.org/book/9798982943309" target="_blank" rel="noopener" data-cta="preorder-faq-paperback-bookshop" aria-label="Preorder the paperback at Bookshop.org">Bookshop.org</a>, the hardcover ($28.95) is at <a href="https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943316" target="_blank" rel="noopener" data-cta="preorder-faq-hardcover-bn" aria-label="Preorder the hardcover at Barnes &amp; Noble">Barnes &amp; Noble</a> and <a href="https://bookshop.org/book/9798982943316" target="_blank" rel="noopener" data-cta="preorder-faq-hardcover-bookshop" aria-label="Preorder the hardcover at Bookshop.org">Bookshop.org</a>, and the Kindle edition ($9.99) is on <a href="https://www.amazon.com/dp/B0GY13P6QQ" target="_blank" rel="noopener" data-cta="preorder-faq-kindle-amazon" aria-label="Preorder the kindle at Amazon">Amazon</a>.</p>
 </details>
 <details>
 <summary>What is the Agency Quotient?</summary>
@@ -659,7 +703,11 @@
 <div class="prose">
 <h2 class="h2" id="final-h">There is no <span>permission slip.</span></h2>
 <p class="big">Read chapter one tonight. The book is out February 23, 2027.</p>
-<p data-when="live" hidden><a class="btn" data-preorder-link href="#" target="_blank" rel="noopener" data-cta="preorder-final">Preorder on Kindle &middot; $9.99 <span class="arr" aria-hidden="true">&rarr;</span></a></p>
+<ul class="formats" aria-label="Preorder The Student Founder">
+<li><span class="fmt">Paperback <b>$19.95</b></span><span class="stores"><a href="https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943309" target="_blank" rel="noopener" data-cta="preorder-final-paperback-bn" aria-label="Preorder the paperback at Barnes &amp; Noble">Barnes &amp; Noble</a><a href="https://bookshop.org/book/9798982943309" target="_blank" rel="noopener" data-cta="preorder-final-paperback-bookshop" aria-label="Preorder the paperback at Bookshop.org">Bookshop.org</a></span></li>
+<li><span class="fmt">Hardcover <b>$28.95</b></span><span class="stores"><a href="https://www.barnesandnoble.com/w/the-student-founder-andrew-ashur/1152269455?ean=9798982943316" target="_blank" rel="noopener" data-cta="preorder-final-hardcover-bn" aria-label="Preorder the hardcover at Barnes &amp; Noble">Barnes &amp; Noble</a><a href="https://bookshop.org/book/9798982943316" target="_blank" rel="noopener" data-cta="preorder-final-hardcover-bookshop" aria-label="Preorder the hardcover at Bookshop.org">Bookshop.org</a></span></li>
+<li><span class="fmt">Kindle <b>$9.99</b></span><span class="stores"><a href="https://www.amazon.com/dp/B0GY13P6QQ" target="_blank" rel="noopener" data-cta="preorder-final-kindle-amazon" aria-label="Preorder the kindle at Amazon">Amazon</a></span></li>
+</ul>
 <form class="signup" data-source="final" novalidate>
 <div class="row">
 <label class="visually-hidden" for="email-final">Email address</label>
@@ -667,7 +715,7 @@
 <button type="submit">Send me chapter one</button>
 </div>
 <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-<p class="fine">Chapter one now, a note when the paperback and hardcover can be ordered, one on February 23, and nothing else unless you ask.</p>
+<p class="fine">Chapter one now, a note on February 23, and nothing else unless you ask.</p>
 <p class="status" role="status" aria-live="polite"></p>
 <div class="done">
 <strong>Chapter one is yours.</strong>
