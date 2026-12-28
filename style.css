@@ -649,13 +649,5 @@ p.kicker, .prose p.kicker, .opening .meta p.kicker, .inside-head p.kicker, .on-i
 .footer .social a:hover, .footer .social a:focus-visible { color: #fff; background: var(--orange); border-color: var(--orange); }
 .footer .social svg { width: 18px; height: 18px; }
 
-/* ---------- Preorder: formats and stores ---------- */
-.formats { list-style: none; margin: 0; padding: 0; max-width: 560px; scroll-margin-top: 120px; }
-.formats li { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 14px; padding: 10px 0; border-top: 1px solid var(--line-ink); }
-.formats li:first-child { border-top: 0; }
-.formats .fmt { font-size: 17px; white-space: nowrap; }
-.formats .fmt b { margin-left: 4px; }
-.formats .stores { display: flex; flex-wrap: wrap; gap: 8px; }
-.formats .stores a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: var(--radius); background: var(--orange); color: #fff; font: 700 15px/1 var(--sans); text-decoration: none; white-space: nowrap; transition: background .15s ease; }
-.formats .stores a:hover { background: var(--orange-deep); }
-.preorder-row .promise { margin-bottom: 4px; }
+/* ---------- Preorder: one button ---------- */
+.preorder-one { max-width: 560px; scroll-margin-top: 120px; }
