@@ -557,3 +557,7 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
 .mx-word { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .08em; margin-bottom: -.08em; }
 .mx-word > span { display: inline-block; will-change: transform; }
 .mx-pending main h1, .mx-pending .hero-text > *, .mx-pending .hero-cover img { visibility: hidden; }
+
+/* Guide next and previous links */
+.step-links { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line); }
+.sheet-tools .sheet-next { flex-basis: 100%; max-width: 64ch; }
