@@ -94,7 +94,7 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
   .top-nav { font-size: 14px; }
   .wordmark { font-size: 21px; }
 }
-@media (max-width: 350px) { .wordmark { font-size: 18px; } .top .wrap { gap: 8px; } }
+@media (max-width: 350px) { .wordmark { font-size: 17px; } .top .wrap { gap: 8px; } .top-link { padding: 9px 10px; } }
 
 /* ---------- Buttons and forms ---------- */
 .btn {
