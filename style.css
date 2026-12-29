@@ -552,3 +552,8 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
 
 .editions .fine a { display: inline; padding: 0; border: 0; text-decoration: underline; text-underline-offset: 3px; }
 .editions .fine a:hover { background: none; color: var(--cream); }
+
+/* Motion (motion-site.js) */
+.mx-word { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .08em; margin-bottom: -.08em; }
+.mx-word > span { display: inline-block; will-change: transform; }
+.mx-pending main h1, .mx-pending .hero-text > *, .mx-pending .hero-cover img { visibility: hidden; }
