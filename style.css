@@ -549,3 +549,6 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
   .top, .sticky-cta, .footer, .inline-cta, .progress, .share { display: none !important; }
 }
 .part + .reading h1 { margin-top: 36px; }
+
+.editions .fine a { display: inline; padding: 0; border: 0; text-decoration: underline; text-underline-offset: 3px; }
+.editions .fine a:hover { background: none; color: var(--cream); }
