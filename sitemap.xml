@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.thestudentfounder.com/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -77,12 +77,27 @@
   </url>
   <url>
     <loc>https://www.thestudentfounder.com/newsletter/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.thestudentfounder.com/newsletter/what-if-it-doesnt-work/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thestudentfounder.com/newsletter/100000-hand-warmers/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thestudentfounder.com/newsletter/12000-on-one-tiny-ad/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thestudentfounder.com/newsletter/80000-job-vs-one-customer/</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

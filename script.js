@@ -268,7 +268,7 @@
       a.href = PREORDER_URL; a.target = '_blank'; a.rel = 'noopener';
       a.removeAttribute('data-focus');
       a.setAttribute('data-cta', a.classList.contains('top-link') ? 'preorder-header' : 'preorder-sticky');
-      a.innerHTML = 'Preorder <span aria-hidden="true">&rarr;</span>';
+      a.textContent = 'Preorder';
     });
   }
 
@@ -407,7 +407,6 @@
       dlg.className = 'nl-thanks';
       dlg.setAttribute('aria-labelledby', 'nl-thanks-h');
       dlg.innerHTML =
-        '<p class="kicker">The Student Founder newsletter</p>' +
         '<h2 class="h2" id="nl-thanks-h">You\u2019re <span>subscribed</span></h2>' +
         '<p>Thanks for signing up. You\u2019ll get one email each Saturday morning.</p>' +
         '<div class="nl-thanks-row">' +
